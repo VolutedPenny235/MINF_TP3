@@ -1,0 +1,1001 @@
+25400 1773314380382 XXXX 1773314380382, Thread 25400: XXXX 1773314380382, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314380480 XXXX 1773314380480, Thread 25400: XXXX 1773314380480, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314380483 XXXX 1773314380483, Thread 25400: XXXX 1773314380483, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314380582 XXXX 1773314380582, Thread 25400: XXXX 1773314380582, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314380584 XXXX 1773314380584, Thread 25400: XXXX 1773314380584, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314380683 XXXX 1773314380683, Thread 25400: XXXX 1773314380683, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314380686 XXXX 1773314380686, Thread 25400: XXXX 1773314380686, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314380784 XXXX 1773314380784, Thread 25400: XXXX 1773314380784, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314380788 XXXX 1773314380788, Thread 25400: XXXX 1773314380788, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314380885 XXXX 1773314380885, Thread 25400: XXXX 1773314380885, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314380887 XXXX 1773314380887, Thread 25400: XXXX 1773314380887, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314380986 XXXX 1773314380986, Thread 25400: XXXX 1773314380986, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314380989 XXXX 1773314380989, Thread 25400: XXXX 1773314380989, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314381088 XXXX 1773314381088, Thread 25400: XXXX 1773314381088, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314381091 XXXX 1773314381091, Thread 25400: XXXX 1773314381091, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314381190 XXXX 1773314381190, Thread 25400: XXXX 1773314381190, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314381192 XXXX 1773314381192, Thread 25400: XXXX 1773314381192, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314381292 XXXX 1773314381292, Thread 25400: XXXX 1773314381292, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314381294 XXXX 1773314381294, Thread 25400: XXXX 1773314381294, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314381393 XXXX 1773314381393, Thread 25400: XXXX 1773314381393, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314381395 XXXX 1773314381395, Thread 25400: XXXX 1773314381395, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314381494 XXXX 1773314381494, Thread 25400: XXXX 1773314381494, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314381497 XXXX 1773314381497, Thread 25400: XXXX 1773314381497, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314381596 XXXX 1773314381596, Thread 25400: XXXX 1773314381596, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314381598 XXXX 1773314381598, Thread 25400: XXXX 1773314381598, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314381696 XXXX 1773314381696, Thread 25400: XXXX 1773314381696, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314381699 XXXX 1773314381699, Thread 25400: XXXX 1773314381699, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314381797 XXXX 1773314381797, Thread 25400: XXXX 1773314381797, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314381800 XXXX 1773314381800, Thread 25400: XXXX 1773314381800, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314381899 XXXX 1773314381899, Thread 25400: XXXX 1773314381899, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314381901 XXXX 1773314381901, Thread 25400: XXXX 1773314381901, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314382000 XXXX 1773314382000, Thread 25400: XXXX 1773314382000, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314382002 XXXX 1773314382002, Thread 25400: XXXX 1773314382002, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314382101 XXXX 1773314382101, Thread 25400: XXXX 1773314382101, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314382103 XXXX 1773314382103, Thread 25400: XXXX 1773314382103, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314382203 XXXX 1773314382203, Thread 25400: XXXX 1773314382203, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314382205 XXXX 1773314382205, Thread 25400: XXXX 1773314382205, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314382304 XXXX 1773314382304, Thread 25400: XXXX 1773314382304, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314382307 XXXX 1773314382307, Thread 25400: XXXX 1773314382307, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314382406 XXXX 1773314382406, Thread 25400: XXXX 1773314382406, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314382408 XXXX 1773314382408, Thread 25400: XXXX 1773314382408, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314382507 XXXX 1773314382507, Thread 25400: XXXX 1773314382507, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314382509 XXXX 1773314382509, Thread 25400: XXXX 1773314382509, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314382607 XXXX 1773314382607, Thread 25400: XXXX 1773314382607, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314382610 XXXX 1773314382610, Thread 25400: XXXX 1773314382610, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314382709 XXXX 1773314382709, Thread 25400: XXXX 1773314382709, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314382711 XXXX 1773314382711, Thread 25400: XXXX 1773314382711, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314382811 XXXX 1773314382811, Thread 25400: XXXX 1773314382811, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314382812 XXXX 1773314382812, Thread 25400: XXXX 1773314382812, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314382912 XXXX 1773314382912, Thread 25400: XXXX 1773314382912, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314382915 XXXX 1773314382915, Thread 25400: XXXX 1773314382915, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314383013 XXXX 1773314383013, Thread 25400: XXXX 1773314383013, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314383015 XXXX 1773314383015, Thread 25400: XXXX 1773314383015, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314383113 XXXX 1773314383113, Thread 25400: XXXX 1773314383113, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314383116 XXXX 1773314383116, Thread 25400: XXXX 1773314383116, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314383215 XXXX 1773314383215, Thread 25400: XXXX 1773314383215, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314383218 XXXX 1773314383218, Thread 25400: XXXX 1773314383218, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314383316 XXXX 1773314383316, Thread 25400: XXXX 1773314383316, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314383319 XXXX 1773314383319, Thread 25400: XXXX 1773314383319, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314383416 XXXX 1773314383416, Thread 25400: XXXX 1773314383416, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314383418 XXXX 1773314383418, Thread 25400: XXXX 1773314383418, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314383519 XXXX 1773314383519, Thread 25400: XXXX 1773314383519, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314383521 XXXX 1773314383521, Thread 25400: XXXX 1773314383521, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314383621 XXXX 1773314383621, Thread 25400: XXXX 1773314383621, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314383623 XXXX 1773314383623, Thread 25400: XXXX 1773314383623, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314383723 XXXX 1773314383723, Thread 25400: XXXX 1773314383723, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314383725 XXXX 1773314383725, Thread 25400: XXXX 1773314383725, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314383824 XXXX 1773314383824, Thread 25400: XXXX 1773314383824, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314383827 XXXX 1773314383827, Thread 25400: XXXX 1773314383827, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314383926 XXXX 1773314383926, Thread 25400: XXXX 1773314383926, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314383928 XXXX 1773314383928, Thread 25400: XXXX 1773314383928, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314384026 XXXX 1773314384026, Thread 25400: XXXX 1773314384026, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314384029 XXXX 1773314384029, Thread 25400: XXXX 1773314384029, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314384128 XXXX 1773314384128, Thread 25400: XXXX 1773314384128, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314384131 XXXX 1773314384131, Thread 25400: XXXX 1773314384131, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314384230 XXXX 1773314384230, Thread 25400: XXXX 1773314384230, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314384232 XXXX 1773314384232, Thread 25400: XXXX 1773314384232, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314384332 XXXX 1773314384332, Thread 25400: XXXX 1773314384332, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314384334 XXXX 1773314384334, Thread 25400: XXXX 1773314384334, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314384434 XXXX 1773314384434, Thread 25400: XXXX 1773314384434, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314384436 XXXX 1773314384436, Thread 25400: XXXX 1773314384436, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314384534 XXXX 1773314384534, Thread 25400: XXXX 1773314384534, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314384538 XXXX 1773314384538, Thread 25400: XXXX 1773314384538, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314384635 XXXX 1773314384635, Thread 25400: XXXX 1773314384635, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314384638 XXXX 1773314384638, Thread 25400: XXXX 1773314384638, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314384738 XXXX 1773314384738, Thread 25400: XXXX 1773314384738, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314384741 XXXX 1773314384741, Thread 25400: XXXX 1773314384741, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314384840 XXXX 1773314384840, Thread 25400: XXXX 1773314384840, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314384842 XXXX 1773314384842, Thread 25400: XXXX 1773314384842, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314384942 XXXX 1773314384942, Thread 25400: XXXX 1773314384942, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314384944 XXXX 1773314384944, Thread 25400: XXXX 1773314384944, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314385043 XXXX 1773314385043, Thread 25400: XXXX 1773314385043, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314385046 XXXX 1773314385046, Thread 25400: XXXX 1773314385046, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314385145 XXXX 1773314385145, Thread 25400: XXXX 1773314385145, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314385148 XXXX 1773314385148, Thread 25400: XXXX 1773314385148, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314385247 XXXX 1773314385247, Thread 25400: XXXX 1773314385247, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314385249 XXXX 1773314385249, Thread 25400: XXXX 1773314385249, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314385349 XXXX 1773314385349, Thread 25400: XXXX 1773314385349, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314385351 XXXX 1773314385351, Thread 25400: XXXX 1773314385351, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314385450 XXXX 1773314385450, Thread 25400: XXXX 1773314385450, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314385452 XXXX 1773314385452, Thread 25400: XXXX 1773314385452, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314385552 XXXX 1773314385552, Thread 25400: XXXX 1773314385552, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314385554 XXXX 1773314385554, Thread 25400: XXXX 1773314385554, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314385654 XXXX 1773314385654, Thread 25400: XXXX 1773314385654, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314385657 XXXX 1773314385657, Thread 25400: XXXX 1773314385657, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314385756 XXXX 1773314385756, Thread 25400: XXXX 1773314385756, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314385758 XXXX 1773314385758, Thread 25400: XXXX 1773314385758, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314385857 XXXX 1773314385857, Thread 25400: XXXX 1773314385857, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314385860 XXXX 1773314385860, Thread 25400: XXXX 1773314385860, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314385959 XXXX 1773314385959, Thread 25400: XXXX 1773314385959, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314385961 XXXX 1773314385961, Thread 25400: XXXX 1773314385961, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314386060 XXXX 1773314386060, Thread 25400: XXXX 1773314386060, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314386062 XXXX 1773314386062, Thread 25400: XXXX 1773314386062, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314386161 XXXX 1773314386161, Thread 25400: XXXX 1773314386161, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314386163 XXXX 1773314386163, Thread 25400: XXXX 1773314386163, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314386263 XXXX 1773314386263, Thread 25400: XXXX 1773314386263, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314386265 XXXX 1773314386265, Thread 25400: XXXX 1773314386265, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314386365 XXXX 1773314386365, Thread 25400: XXXX 1773314386365, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314386368 XXXX 1773314386368, Thread 25400: XXXX 1773314386368, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314386466 XXXX 1773314386466, Thread 25400: XXXX 1773314386466, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314386469 XXXX 1773314386469, Thread 25400: XXXX 1773314386469, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314386568 XXXX 1773314386568, Thread 25400: XXXX 1773314386568, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314386571 XXXX 1773314386571, Thread 25400: XXXX 1773314386571, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314386669 XXXX 1773314386669, Thread 25400: XXXX 1773314386669, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314386671 XXXX 1773314386671, Thread 25400: XXXX 1773314386671, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314386769 XXXX 1773314386769, Thread 25400: XXXX 1773314386769, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314386771 XXXX 1773314386771, Thread 25400: XXXX 1773314386771, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314386870 XXXX 1773314386870, Thread 25400: XXXX 1773314386870, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314386873 XXXX 1773314386873, Thread 25400: XXXX 1773314386873, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314386971 XXXX 1773314386971, Thread 25400: XXXX 1773314386971, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314386974 XXXX 1773314386974, Thread 25400: XXXX 1773314386974, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314387072 XXXX 1773314387072, Thread 25400: XXXX 1773314387072, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314387075 XXXX 1773314387075, Thread 25400: XXXX 1773314387075, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314387173 XXXX 1773314387173, Thread 25400: XXXX 1773314387173, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314387175 XXXX 1773314387175, Thread 25400: XXXX 1773314387175, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314387274 XXXX 1773314387274, Thread 25400: XXXX 1773314387274, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314387277 XXXX 1773314387277, Thread 25400: XXXX 1773314387277, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314387376 XXXX 1773314387376, Thread 25400: XXXX 1773314387376, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314387379 XXXX 1773314387379, Thread 25400: XXXX 1773314387379, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314387476 XXXX 1773314387476, Thread 25400: XXXX 1773314387476, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314387479 XXXX 1773314387479, Thread 25400: XXXX 1773314387479, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314387577 XXXX 1773314387577, Thread 25400: XXXX 1773314387577, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314387580 XXXX 1773314387580, Thread 25400: XXXX 1773314387580, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314387678 XXXX 1773314387678, Thread 25400: XXXX 1773314387678, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314387680 XXXX 1773314387680, Thread 25400: XXXX 1773314387680, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314387777 XXXX 1773314387777, Thread 25400: XXXX 1773314387777, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314387779 XXXX 1773314387779, Thread 25400: XXXX 1773314387779, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314387878 XXXX 1773314387878, Thread 25400: XXXX 1773314387878, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314387881 XXXX 1773314387881, Thread 25400: XXXX 1773314387881, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314387979 XXXX 1773314387979, Thread 25400: XXXX 1773314387979, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314387982 XXXX 1773314387982, Thread 25400: XXXX 1773314387982, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314388081 XXXX 1773314388081, Thread 25400: XXXX 1773314388081, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314388083 XXXX 1773314388083, Thread 25400: XXXX 1773314388083, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314388181 XXXX 1773314388181, Thread 25400: XXXX 1773314388181, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314388184 XXXX 1773314388184, Thread 25400: XXXX 1773314388184, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314388282 XXXX 1773314388282, Thread 25400: XXXX 1773314388282, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314388284 XXXX 1773314388284, Thread 25400: XXXX 1773314388284, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314388384 XXXX 1773314388384, Thread 25400: XXXX 1773314388382, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314388386 XXXX 1773314388386, Thread 25400: XXXX 1773314388386, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314388483 XXXX 1773314388483, Thread 25400: XXXX 1773314388483, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314388485 XXXX 1773314388485, Thread 25400: XXXX 1773314388485, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314388585 XXXX 1773314388585, Thread 25400: XXXX 1773314388585, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314388587 XXXX 1773314388587, Thread 25400: XXXX 1773314388587, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314388685 XXXX 1773314388685, Thread 25400: XXXX 1773314388685, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314388687 XXXX 1773314388687, Thread 25400: XXXX 1773314388687, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314388784 XXXX 1773314388784, Thread 25400: XXXX 1773314388784, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314388787 XXXX 1773314388787, Thread 25400: XXXX 1773314388787, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314388885 XXXX 1773314388885, Thread 25400: XXXX 1773314388885, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314388888 XXXX 1773314388888, Thread 25400: XXXX 1773314388888, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314388987 XXXX 1773314388987, Thread 25400: XXXX 1773314388987, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314388989 XXXX 1773314388989, Thread 25400: XXXX 1773314388989, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314389088 XXXX 1773314389088, Thread 25400: XXXX 1773314389088, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314389090 XXXX 1773314389090, Thread 25400: XXXX 1773314389090, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314389190 XXXX 1773314389190, Thread 25400: XXXX 1773314389190, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314389192 XXXX 1773314389192, Thread 25400: XXXX 1773314389192, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314389291 XXXX 1773314389291, Thread 25400: XXXX 1773314389291, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314389294 XXXX 1773314389294, Thread 25400: XXXX 1773314389294, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314389393 XXXX 1773314389393, Thread 25400: XXXX 1773314389393, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314389395 XXXX 1773314389395, Thread 25400: XXXX 1773314389395, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314389494 XXXX 1773314389494, Thread 25400: XXXX 1773314389494, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314389496 XXXX 1773314389496, Thread 25400: XXXX 1773314389496, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314389595 XXXX 1773314389595, Thread 25400: XXXX 1773314389595, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314389598 XXXX 1773314389598, Thread 25400: XXXX 1773314389598, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314389696 XXXX 1773314389696, Thread 25400: XXXX 1773314389696, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314389699 XXXX 1773314389699, Thread 25400: XXXX 1773314389699, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314389797 XXXX 1773314389797, Thread 25400: XXXX 1773314389797, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314389800 XXXX 1773314389800, Thread 25400: XXXX 1773314389800, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314389897 XXXX 1773314389897, Thread 25400: XXXX 1773314389897, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314389900 XXXX 1773314389900, Thread 25400: XXXX 1773314389900, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314390000 XXXX 1773314390000, Thread 25400: XXXX 1773314390000, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314390002 XXXX 1773314390002, Thread 25400: XXXX 1773314390002, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314390100 XXXX 1773314390100, Thread 25400: XXXX 1773314390100, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314390102 XXXX 1773314390102, Thread 25400: XXXX 1773314390102, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314390202 XXXX 1773314390202, Thread 25400: XXXX 1773314390202, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314390204 XXXX 1773314390204, Thread 25400: XXXX 1773314390204, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314390303 XXXX 1773314390303, Thread 25400: XXXX 1773314390303, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314390306 XXXX 1773314390306, Thread 25400: XXXX 1773314390306, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314390405 XXXX 1773314390405, Thread 25400: XXXX 1773314390405, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314390407 XXXX 1773314390407, Thread 25400: XXXX 1773314390407, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314390505 XXXX 1773314390505, Thread 25400: XXXX 1773314390505, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314390508 XXXX 1773314390508, Thread 25400: XXXX 1773314390508, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314390607 XXXX 1773314390607, Thread 25400: XXXX 1773314390607, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314390609 XXXX 1773314390609, Thread 25400: XXXX 1773314390609, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314390709 XXXX 1773314390709, Thread 25400: XXXX 1773314390709, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314390711 XXXX 1773314390711, Thread 25400: XXXX 1773314390711, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314390810 XXXX 1773314390810, Thread 25400: XXXX 1773314390810, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314390812 XXXX 1773314390812, Thread 25400: XXXX 1773314390812, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314390911 XXXX 1773314390911, Thread 25400: XXXX 1773314390911, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314390914 XXXX 1773314390914, Thread 25400: XXXX 1773314390914, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314391013 XXXX 1773314391013, Thread 25400: XXXX 1773314391013, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314391016 XXXX 1773314391016, Thread 25400: XXXX 1773314391016, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314391113 XXXX 1773314391113, Thread 25400: XXXX 1773314391113, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314391115 XXXX 1773314391115, Thread 25400: XXXX 1773314391115, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314391214 XXXX 1773314391214, Thread 25400: XXXX 1773314391214, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314391215 XXXX 1773314391215, Thread 25400: XXXX 1773314391215, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314391315 XXXX 1773314391315, Thread 25400: XXXX 1773314391315, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314391318 XXXX 1773314391318, Thread 25400: XXXX 1773314391318, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314391417 XXXX 1773314391417, Thread 25400: XXXX 1773314391417, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314391419 XXXX 1773314391419, Thread 25400: XXXX 1773314391419, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314391518 XXXX 1773314391518, Thread 25400: XXXX 1773314391518, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314391519 XXXX 1773314391519, Thread 25400: XXXX 1773314391519, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314391619 XXXX 1773314391619, Thread 25400: XXXX 1773314391619, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314391621 XXXX 1773314391621, Thread 25400: XXXX 1773314391621, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314391720 XXXX 1773314391720, Thread 25400: XXXX 1773314391720, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314391722 XXXX 1773314391722, Thread 25400: XXXX 1773314391722, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314391821 XXXX 1773314391821, Thread 25400: XXXX 1773314391821, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314391823 XXXX 1773314391823, Thread 25400: XXXX 1773314391823, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314391922 XXXX 1773314391922, Thread 25400: XXXX 1773314391922, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314391925 XXXX 1773314391925, Thread 25400: XXXX 1773314391925, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314392023 XXXX 1773314392023, Thread 25400: XXXX 1773314392023, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314392026 XXXX 1773314392026, Thread 25400: XXXX 1773314392026, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314392125 XXXX 1773314392125, Thread 25400: XXXX 1773314392125, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314392128 XXXX 1773314392128, Thread 25400: XXXX 1773314392128, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314392226 XXXX 1773314392226, Thread 25400: XXXX 1773314392226, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314392228 XXXX 1773314392228, Thread 25400: XXXX 1773314392228, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314392328 XXXX 1773314392328, Thread 25400: XXXX 1773314392328, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314392331 XXXX 1773314392331, Thread 25400: XXXX 1773314392331, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314392430 XXXX 1773314392430, Thread 25400: XXXX 1773314392430, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314392433 XXXX 1773314392433, Thread 25400: XXXX 1773314392433, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314392532 XXXX 1773314392532, Thread 25400: XXXX 1773314392532, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314392534 XXXX 1773314392534, Thread 25400: XXXX 1773314392534, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314392633 XXXX 1773314392633, Thread 25400: XXXX 1773314392633, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314392636 XXXX 1773314392636, Thread 25400: XXXX 1773314392636, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314392735 XXXX 1773314392735, Thread 25400: XXXX 1773314392735, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314392738 XXXX 1773314392738, Thread 25400: XXXX 1773314392738, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314392835 XXXX 1773314392835, Thread 25400: XXXX 1773314392835, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314392837 XXXX 1773314392837, Thread 25400: XXXX 1773314392837, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314392937 XXXX 1773314392937, Thread 25400: XXXX 1773314392937, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314392940 XXXX 1773314392940, Thread 25400: XXXX 1773314392940, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314393039 XXXX 1773314393039, Thread 25400: XXXX 1773314393039, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314393041 XXXX 1773314393041, Thread 25400: XXXX 1773314393041, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314393141 XXXX 1773314393141, Thread 25400: XXXX 1773314393141, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314393143 XXXX 1773314393143, Thread 25400: XXXX 1773314393143, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314393243 XXXX 1773314393243, Thread 25400: XXXX 1773314393243, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314393245 XXXX 1773314393245, Thread 25400: XXXX 1773314393245, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314393344 XXXX 1773314393344, Thread 25400: XXXX 1773314393344, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314393346 XXXX 1773314393346, Thread 25400: XXXX 1773314393346, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314393446 XXXX 1773314393446, Thread 25400: XXXX 1773314393446, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314393448 XXXX 1773314393448, Thread 25400: XXXX 1773314393448, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314393547 XXXX 1773314393547, Thread 25400: XXXX 1773314393547, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314393549 XXXX 1773314393549, Thread 25400: XXXX 1773314393549, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314393649 XXXX 1773314393649, Thread 25400: XXXX 1773314393649, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314393651 XXXX 1773314393651, Thread 25400: XXXX 1773314393651, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314393751 XXXX 1773314393751, Thread 25400: XXXX 1773314393751, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314393753 XXXX 1773314393753, Thread 25400: XXXX 1773314393753, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314393852 XXXX 1773314393852, Thread 25400: XXXX 1773314393852, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314393855 XXXX 1773314393855, Thread 25400: XXXX 1773314393855, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314393953 XXXX 1773314393953, Thread 25400: XXXX 1773314393953, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314393955 XXXX 1773314393955, Thread 25400: XXXX 1773314393955, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314394054 XXXX 1773314394054, Thread 25400: XXXX 1773314394054, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314394057 XXXX 1773314394057, Thread 25400: XXXX 1773314394057, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314394157 XXXX 1773314394157, Thread 25400: XXXX 1773314394157, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314394159 XXXX 1773314394159, Thread 25400: XXXX 1773314394159, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314394259 XXXX 1773314394259, Thread 25400: XXXX 1773314394259, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314394261 XXXX 1773314394261, Thread 25400: XXXX 1773314394261, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314394360 XXXX 1773314394360, Thread 25400: XXXX 1773314394360, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314394363 XXXX 1773314394363, Thread 25400: XXXX 1773314394363, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314394462 XXXX 1773314394462, Thread 25400: XXXX 1773314394462, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314394465 XXXX 1773314394465, Thread 25400: XXXX 1773314394465, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314394565 XXXX 1773314394565, Thread 25400: XXXX 1773314394565, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314394567 XXXX 1773314394567, Thread 25400: XXXX 1773314394567, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314394667 XXXX 1773314394667, Thread 25400: XXXX 1773314394667, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314394669 XXXX 1773314394669, Thread 25400: XXXX 1773314394669, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314394768 XXXX 1773314394768, Thread 25400: XXXX 1773314394768, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314394771 XXXX 1773314394771, Thread 25400: XXXX 1773314394771, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314394869 XXXX 1773314394869, Thread 25400: XXXX 1773314394869, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314394871 XXXX 1773314394871, Thread 25400: XXXX 1773314394871, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314394969 XXXX 1773314394969, Thread 25400: XXXX 1773314394969, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314394972 XXXX 1773314394972, Thread 25400: XXXX 1773314394972, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314395069 XXXX 1773314395069, Thread 25400: XXXX 1773314395069, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314395071 XXXX 1773314395071, Thread 25400: XXXX 1773314395071, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314395170 XXXX 1773314395170, Thread 25400: XXXX 1773314395170, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314395173 XXXX 1773314395173, Thread 25400: XXXX 1773314395173, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314395270 XXXX 1773314395270, Thread 25400: XXXX 1773314395270, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314395273 XXXX 1773314395273, Thread 25400: XXXX 1773314395273, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314395372 XXXX 1773314395372, Thread 25400: XXXX 1773314395372, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314395374 XXXX 1773314395374, Thread 25400: XXXX 1773314395374, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314395473 XXXX 1773314395473, Thread 25400: XXXX 1773314395473, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314395475 XXXX 1773314395475, Thread 25400: XXXX 1773314395475, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314395573 XXXX 1773314395573, Thread 25400: XXXX 1773314395573, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314395576 XXXX 1773314395576, Thread 25400: XXXX 1773314395576, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314395674 XXXX 1773314395674, Thread 25400: XXXX 1773314395674, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314395676 XXXX 1773314395676, Thread 25400: XXXX 1773314395676, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314395776 XXXX 1773314395776, Thread 25400: XXXX 1773314395776, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314395778 XXXX 1773314395778, Thread 25400: XXXX 1773314395778, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314395878 XXXX 1773314395878, Thread 25400: XXXX 1773314395878, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314395880 XXXX 1773314395880, Thread 25400: XXXX 1773314395880, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314395978 XXXX 1773314395978, Thread 25400: XXXX 1773314395978, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314395981 XXXX 1773314395981, Thread 25400: XXXX 1773314395981, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314396078 XXXX 1773314396078, Thread 25400: XXXX 1773314396078, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314396081 XXXX 1773314396081, Thread 25400: XXXX 1773314396081, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314396179 XXXX 1773314396179, Thread 25400: XXXX 1773314396178, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314396181 XXXX 1773314396181, Thread 25400: XXXX 1773314396181, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314396281 XXXX 1773314396281, Thread 25400: XXXX 1773314396281, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314396283 XXXX 1773314396283, Thread 25400: XXXX 1773314396283, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314396381 XXXX 1773314396381, Thread 25400: XXXX 1773314396381, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314396384 XXXX 1773314396384, Thread 25400: XXXX 1773314396384, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314396481 XXXX 1773314396481, Thread 25400: XXXX 1773314396481, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314396484 XXXX 1773314396484, Thread 25400: XXXX 1773314396484, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314396581 XXXX 1773314396581, Thread 25400: XXXX 1773314396581, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314396583 XXXX 1773314396583, Thread 25400: XXXX 1773314396583, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314396683 XXXX 1773314396683, Thread 25400: XXXX 1773314396683, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314396685 XXXX 1773314396685, Thread 25400: XXXX 1773314396685, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314396784 XXXX 1773314396784, Thread 25400: XXXX 1773314396784, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314396787 XXXX 1773314396787, Thread 25400: XXXX 1773314396787, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314396886 XXXX 1773314396886, Thread 25400: XXXX 1773314396886, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314396887 XXXX 1773314396887, Thread 25400: XXXX 1773314396887, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314396986 XXXX 1773314396986, Thread 25400: XXXX 1773314396986, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314396988 XXXX 1773314396988, Thread 25400: XXXX 1773314396988, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314397086 XXXX 1773314397086, Thread 25400: XXXX 1773314397086, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314397089 XXXX 1773314397089, Thread 25400: XXXX 1773314397089, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314397186 XXXX 1773314397186, Thread 25400: XXXX 1773314397186, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314397188 XXXX 1773314397188, Thread 25400: XXXX 1773314397188, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314397288 XXXX 1773314397288, Thread 25400: XXXX 1773314397288, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314397290 XXXX 1773314397290, Thread 25400: XXXX 1773314397290, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314397388 XXXX 1773314397388, Thread 25400: XXXX 1773314397388, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314397391 XXXX 1773314397391, Thread 25400: XXXX 1773314397391, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314397488 XXXX 1773314397488, Thread 25400: XXXX 1773314397488, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314397491 XXXX 1773314397491, Thread 25400: XXXX 1773314397491, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314397589 XXXX 1773314397589, Thread 25400: XXXX 1773314397589, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314397592 XXXX 1773314397592, Thread 25400: XXXX 1773314397592, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314397691 XXXX 1773314397691, Thread 25400: XXXX 1773314397691, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314397693 XXXX 1773314397693, Thread 25400: XXXX 1773314397693, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314397793 XXXX 1773314397793, Thread 25400: XXXX 1773314397793, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314397796 XXXX 1773314397796, Thread 25400: XXXX 1773314397796, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314397893 XXXX 1773314397893, Thread 25400: XXXX 1773314397893, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314397896 XXXX 1773314397896, Thread 25400: XXXX 1773314397896, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314397994 XXXX 1773314397994, Thread 25400: XXXX 1773314397994, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314397996 XXXX 1773314397996, Thread 25400: XXXX 1773314397996, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314398094 XXXX 1773314398094, Thread 25400: XXXX 1773314398094, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314398097 XXXX 1773314398097, Thread 25400: XXXX 1773314398097, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314398195 XXXX 1773314398195, Thread 25400: XXXX 1773314398195, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314398198 XXXX 1773314398198, Thread 25400: XXXX 1773314398198, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314398296 XXXX 1773314398296, Thread 25400: XXXX 1773314398296, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314398299 XXXX 1773314398299, Thread 25400: XXXX 1773314398299, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314398398 XXXX 1773314398398, Thread 25400: XXXX 1773314398398, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314398401 XXXX 1773314398401, Thread 25400: XXXX 1773314398401, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314398501 XXXX 1773314398501, Thread 25400: XXXX 1773314398501, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314398503 XXXX 1773314398503, Thread 25400: XXXX 1773314398503, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314398603 XXXX 1773314398602, Thread 25400: XXXX 1773314398602, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314398605 XXXX 1773314398605, Thread 25400: XXXX 1773314398605, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314398702 XXXX 1773314398702, Thread 25400: XXXX 1773314398702, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314398705 XXXX 1773314398705, Thread 25400: XXXX 1773314398705, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314398803 XXXX 1773314398803, Thread 25400: XXXX 1773314398803, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314398806 XXXX 1773314398806, Thread 25400: XXXX 1773314398806, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314398905 XXXX 1773314398905, Thread 25400: XXXX 1773314398905, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314398908 XXXX 1773314398908, Thread 25400: XXXX 1773314398908, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314399007 XXXX 1773314399007, Thread 25400: XXXX 1773314399007, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314399009 XXXX 1773314399009, Thread 25400: XXXX 1773314399009, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314399107 XXXX 1773314399107, Thread 25400: XXXX 1773314399107, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314399110 XXXX 1773314399110, Thread 25400: XXXX 1773314399110, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314399208 XXXX 1773314399208, Thread 25400: XXXX 1773314399208, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314399211 XXXX 1773314399211, Thread 25400: XXXX 1773314399211, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314399310 XXXX 1773314399310, Thread 25400: XXXX 1773314399310, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314399312 XXXX 1773314399312, Thread 25400: XXXX 1773314399312, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314399411 XXXX 1773314399411, Thread 25400: XXXX 1773314399411, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314399413 XXXX 1773314399413, Thread 25400: XXXX 1773314399413, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314399512 XXXX 1773314399512, Thread 25400: XXXX 1773314399512, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314399515 XXXX 1773314399515, Thread 25400: XXXX 1773314399515, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314399614 XXXX 1773314399614, Thread 25400: XXXX 1773314399614, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314399617 XXXX 1773314399617, Thread 25400: XXXX 1773314399617, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314399716 XXXX 1773314399716, Thread 25400: XXXX 1773314399716, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314399718 XXXX 1773314399718, Thread 25400: XXXX 1773314399718, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314399816 XXXX 1773314399816, Thread 25400: XXXX 1773314399816, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314399818 XXXX 1773314399818, Thread 25400: XXXX 1773314399818, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314399918 XXXX 1773314399918, Thread 25400: XXXX 1773314399918, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314399920 XXXX 1773314399920, Thread 25400: XXXX 1773314399920, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314400018 XXXX 1773314400018, Thread 25400: XXXX 1773314400018, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314400020 XXXX 1773314400020, Thread 25400: XXXX 1773314400020, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314400119 XXXX 1773314400119, Thread 25400: XXXX 1773314400119, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314400122 XXXX 1773314400122, Thread 25400: XXXX 1773314400122, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314400220 XXXX 1773314400220, Thread 25400: XXXX 1773314400220, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314400222 XXXX 1773314400222, Thread 25400: XXXX 1773314400222, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314400320 XXXX 1773314400320, Thread 25400: XXXX 1773314400320, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314400323 XXXX 1773314400323, Thread 25400: XXXX 1773314400323, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314400422 XXXX 1773314400422, Thread 25400: XXXX 1773314400422, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314400425 XXXX 1773314400425, Thread 25400: XXXX 1773314400425, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314400523 XXXX 1773314400523, Thread 25400: XXXX 1773314400523, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314400526 XXXX 1773314400526, Thread 25400: XXXX 1773314400526, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314400625 XXXX 1773314400625, Thread 25400: XXXX 1773314400625, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314400627 XXXX 1773314400627, Thread 25400: XXXX 1773314400627, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314400726 XXXX 1773314400726, Thread 25400: XXXX 1773314400726, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314400728 XXXX 1773314400728, Thread 25400: XXXX 1773314400728, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314400826 XXXX 1773314400826, Thread 25400: XXXX 1773314400826, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314400828 XXXX 1773314400828, Thread 25400: XXXX 1773314400828, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314400928 XXXX 1773314400928, Thread 25400: XXXX 1773314400928, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314400931 XXXX 1773314400931, Thread 25400: XXXX 1773314400931, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314401029 XXXX 1773314401029, Thread 25400: XXXX 1773314401029, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314401032 XXXX 1773314401032, Thread 25400: XXXX 1773314401032, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314401130 XXXX 1773314401130, Thread 25400: XXXX 1773314401130, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314401133 XXXX 1773314401133, Thread 25400: XXXX 1773314401133, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314401232 XXXX 1773314401232, Thread 25400: XXXX 1773314401232, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314401234 XXXX 1773314401234, Thread 25400: XXXX 1773314401234, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314401334 XXXX 1773314401334, Thread 25400: XXXX 1773314401334, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314401336 XXXX 1773314401336, Thread 25400: XXXX 1773314401336, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314401435 XXXX 1773314401435, Thread 25400: XXXX 1773314401435, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314401437 XXXX 1773314401437, Thread 25400: XXXX 1773314401437, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314401536 XXXX 1773314401536, Thread 25400: XXXX 1773314401536, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314401539 XXXX 1773314401539, Thread 25400: XXXX 1773314401539, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314401638 XXXX 1773314401638, Thread 25400: XXXX 1773314401638, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314401640 XXXX 1773314401640, Thread 25400: XXXX 1773314401640, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314401738 XXXX 1773314401738, Thread 25400: XXXX 1773314401738, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314401740 XXXX 1773314401740, Thread 25400: XXXX 1773314401740, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314401839 XXXX 1773314401839, Thread 25400: XXXX 1773314401839, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314401842 XXXX 1773314401842, Thread 25400: XXXX 1773314401842, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314401940 XXXX 1773314401940, Thread 25400: XXXX 1773314401940, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314401942 XXXX 1773314401942, Thread 25400: XXXX 1773314401942, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314402042 XXXX 1773314402042, Thread 25400: XXXX 1773314402042, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314402045 XXXX 1773314402045, Thread 25400: XXXX 1773314402045, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314402144 XXXX 1773314402144, Thread 25400: XXXX 1773314402144, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314402147 XXXX 1773314402147, Thread 25400: XXXX 1773314402147, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314402246 XXXX 1773314402246, Thread 25400: XXXX 1773314402246, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314402249 XXXX 1773314402249, Thread 25400: XXXX 1773314402249, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314402347 XXXX 1773314402347, Thread 25400: XXXX 1773314402347, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314402350 XXXX 1773314402350, Thread 25400: XXXX 1773314402350, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314402449 XXXX 1773314402449, Thread 25400: XXXX 1773314402449, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314402451 XXXX 1773314402451, Thread 25400: XXXX 1773314402451, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314402549 XXXX 1773314402549, Thread 25400: XXXX 1773314402549, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314402552 XXXX 1773314402552, Thread 25400: XXXX 1773314402552, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314402650 XXXX 1773314402650, Thread 25400: XXXX 1773314402650, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314402653 XXXX 1773314402653, Thread 25400: XXXX 1773314402653, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314402752 XXXX 1773314402752, Thread 25400: XXXX 1773314402752, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314402755 XXXX 1773314402755, Thread 25400: XXXX 1773314402755, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314402852 XXXX 1773314402852, Thread 25400: XXXX 1773314402852, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314402855 XXXX 1773314402855, Thread 25400: XXXX 1773314402855, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314402953 XXXX 1773314402953, Thread 25400: XXXX 1773314402953, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314402955 XXXX 1773314402955, Thread 25400: XXXX 1773314402955, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314403053 XXXX 1773314403053, Thread 25400: XXXX 1773314403053, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314403055 XXXX 1773314403055, Thread 25400: XXXX 1773314403055, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314403153 XXXX 1773314403153, Thread 25400: XXXX 1773314403153, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314403155 XXXX 1773314403155, Thread 25400: XXXX 1773314403155, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314403255 XXXX 1773314403255, Thread 25400: XXXX 1773314403255, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314403257 XXXX 1773314403257, Thread 25400: XXXX 1773314403257, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314403355 XXXX 1773314403355, Thread 25400: XXXX 1773314403355, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314403357 XXXX 1773314403357, Thread 25400: XXXX 1773314403357, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314403456 XXXX 1773314403456, Thread 25400: XXXX 1773314403456, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314403458 XXXX 1773314403458, Thread 25400: XXXX 1773314403458, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314403557 XXXX 1773314403557, Thread 25400: XXXX 1773314403557, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314403559 XXXX 1773314403559, Thread 25400: XXXX 1773314403559, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314403657 XXXX 1773314403657, Thread 25400: XXXX 1773314403657, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314403659 XXXX 1773314403659, Thread 25400: XXXX 1773314403659, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314403759 XXXX 1773314403759, Thread 25400: XXXX 1773314403759, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314403761 XXXX 1773314403761, Thread 25400: XXXX 1773314403761, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314403860 XXXX 1773314403860, Thread 25400: XXXX 1773314403860, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314403863 XXXX 1773314403863, Thread 25400: XXXX 1773314403863, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314403962 XXXX 1773314403962, Thread 25400: XXXX 1773314403962, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314403964 XXXX 1773314403964, Thread 25400: XXXX 1773314403964, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314404063 XXXX 1773314404063, Thread 25400: XXXX 1773314404063, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314404066 XXXX 1773314404066, Thread 25400: XXXX 1773314404066, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314404165 XXXX 1773314404165, Thread 25400: XXXX 1773314404165, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314404168 XXXX 1773314404168, Thread 25400: XXXX 1773314404168, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314404266 XXXX 1773314404266, Thread 25400: XXXX 1773314404266, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314404269 XXXX 1773314404269, Thread 25400: XXXX 1773314404269, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314404367 XXXX 1773314404367, Thread 25400: XXXX 1773314404367, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314404370 XXXX 1773314404370, Thread 25400: XXXX 1773314404370, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314404469 XXXX 1773314404469, Thread 25400: XXXX 1773314404469, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314404471 XXXX 1773314404471, Thread 25400: XXXX 1773314404471, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314404571 XXXX 1773314404571, Thread 25400: XXXX 1773314404571, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314404574 XXXX 1773314404574, Thread 25400: XXXX 1773314404574, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314404674 XXXX 1773314404674, Thread 25400: XXXX 1773314404674, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314404677 XXXX 1773314404677, Thread 25400: XXXX 1773314404677, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314404775 XXXX 1773314404775, Thread 25400: XXXX 1773314404775, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314404778 XXXX 1773314404778, Thread 25400: XXXX 1773314404778, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314404878 XXXX 1773314404878, Thread 25400: XXXX 1773314404878, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314404881 XXXX 1773314404881, Thread 25400: XXXX 1773314404881, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314404978 XXXX 1773314404978, Thread 25400: XXXX 1773314404978, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314404981 XXXX 1773314404981, Thread 25400: XXXX 1773314404981, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314405080 XXXX 1773314405080, Thread 25400: XXXX 1773314405080, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314405082 XXXX 1773314405082, Thread 25400: XXXX 1773314405082, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314405180 XXXX 1773314405180, Thread 25400: XXXX 1773314405180, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314405183 XXXX 1773314405183, Thread 25400: XXXX 1773314405183, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314405282 XXXX 1773314405282, Thread 25400: XXXX 1773314405282, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314405284 XXXX 1773314405284, Thread 25400: XXXX 1773314405284, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314405383 XXXX 1773314405383, Thread 25400: XXXX 1773314405383, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314405386 XXXX 1773314405386, Thread 25400: XXXX 1773314405386, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314405485 XXXX 1773314405485, Thread 25400: XXXX 1773314405485, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314405487 XXXX 1773314405487, Thread 25400: XXXX 1773314405487, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314405586 XXXX 1773314405586, Thread 25400: XXXX 1773314405586, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314405588 XXXX 1773314405588, Thread 25400: XXXX 1773314405588, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314405687 XXXX 1773314405687, Thread 25400: XXXX 1773314405687, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314405690 XXXX 1773314405690, Thread 25400: XXXX 1773314405690, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314405789 XXXX 1773314405789, Thread 25400: XXXX 1773314405789, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314405791 XXXX 1773314405791, Thread 25400: XXXX 1773314405791, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314405891 XXXX 1773314405891, Thread 25400: XXXX 1773314405891, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314405894 XXXX 1773314405894, Thread 25400: XXXX 1773314405894, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314405992 XXXX 1773314405992, Thread 25400: XXXX 1773314405992, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314405995 XXXX 1773314405995, Thread 25400: XXXX 1773314405995, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314406093 XXXX 1773314406093, Thread 25400: XXXX 1773314406093, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314406095 XXXX 1773314406095, Thread 25400: XXXX 1773314406095, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314406194 XXXX 1773314406194, Thread 25400: XXXX 1773314406194, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314406197 XXXX 1773314406197, Thread 25400: XXXX 1773314406197, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314406296 XXXX 1773314406296, Thread 25400: XXXX 1773314406296, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314406298 XXXX 1773314406298, Thread 25400: XXXX 1773314406298, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314406398 XXXX 1773314406398, Thread 25400: XXXX 1773314406398, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314406400 XXXX 1773314406400, Thread 25400: XXXX 1773314406400, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314406499 XXXX 1773314406499, Thread 25400: XXXX 1773314406499, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314406502 XXXX 1773314406502, Thread 25400: XXXX 1773314406502, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314406601 XXXX 1773314406601, Thread 25400: XXXX 1773314406601, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314406604 XXXX 1773314406604, Thread 25400: XXXX 1773314406604, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314406701 XXXX 1773314406701, Thread 25400: XXXX 1773314406701, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314406704 XXXX 1773314406704, Thread 25400: XXXX 1773314406704, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314406803 XXXX 1773314406803, Thread 25400: XXXX 1773314406803, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314406805 XXXX 1773314406805, Thread 25400: XXXX 1773314406805, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314406905 XXXX 1773314406905, Thread 25400: XXXX 1773314406905, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314406907 XXXX 1773314406907, Thread 25400: XXXX 1773314406907, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314407006 XXXX 1773314407006, Thread 25400: XXXX 1773314407006, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314407009 XXXX 1773314407009, Thread 25400: XXXX 1773314407009, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314407108 XXXX 1773314407107, Thread 25400: XXXX 1773314407107, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314407111 XXXX 1773314407111, Thread 25400: XXXX 1773314407111, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314407210 XXXX 1773314407210, Thread 25400: XXXX 1773314407210, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314407212 XXXX 1773314407212, Thread 25400: XXXX 1773314407212, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314407311 XXXX 1773314407311, Thread 25400: XXXX 1773314407311, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314407314 XXXX 1773314407314, Thread 25400: XXXX 1773314407314, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314407413 XXXX 1773314407413, Thread 25400: XXXX 1773314407413, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314407415 XXXX 1773314407415, Thread 25400: XXXX 1773314407415, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314407515 XXXX 1773314407515, Thread 25400: XXXX 1773314407515, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314407518 XXXX 1773314407518, Thread 25400: XXXX 1773314407518, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314407617 XXXX 1773314407617, Thread 25400: XXXX 1773314407617, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314407620 XXXX 1773314407620, Thread 25400: XXXX 1773314407620, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314407719 XXXX 1773314407719, Thread 25400: XXXX 1773314407719, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314407721 XXXX 1773314407721, Thread 25400: XXXX 1773314407721, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314407819 XXXX 1773314407819, Thread 25400: XXXX 1773314407819, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314407821 XXXX 1773314407821, Thread 25400: XXXX 1773314407821, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314407921 XXXX 1773314407921, Thread 25400: XXXX 1773314407921, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314407923 XXXX 1773314407923, Thread 25400: XXXX 1773314407923, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314408022 XXXX 1773314408022, Thread 25400: XXXX 1773314408022, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314408025 XXXX 1773314408025, Thread 25400: XXXX 1773314408025, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314408123 XXXX 1773314408123, Thread 25400: XXXX 1773314408123, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314408126 XXXX 1773314408126, Thread 25400: XXXX 1773314408126, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314408225 XXXX 1773314408225, Thread 25400: XXXX 1773314408225, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314408226 XXXX 1773314408226, Thread 25400: XXXX 1773314408226, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314408324 XXXX 1773314408324, Thread 25400: XXXX 1773314408324, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314408326 XXXX 1773314408326, Thread 25400: XXXX 1773314408326, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314408424 XXXX 1773314408424, Thread 25400: XXXX 1773314408424, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314408426 XXXX 1773314408426, Thread 25400: XXXX 1773314408426, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314408524 XXXX 1773314408524, Thread 25400: XXXX 1773314408524, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314408527 XXXX 1773314408527, Thread 25400: XXXX 1773314408527, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314408626 XXXX 1773314408626, Thread 25400: XXXX 1773314408626, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314408628 XXXX 1773314408628, Thread 25400: XXXX 1773314408628, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314408726 XXXX 1773314408726, Thread 25400: XXXX 1773314408726, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314408729 XXXX 1773314408729, Thread 25400: XXXX 1773314408729, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314408826 XXXX 1773314408826, Thread 25400: XXXX 1773314408826, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314408828 XXXX 1773314408828, Thread 25400: XXXX 1773314408828, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314408927 XXXX 1773314408927, Thread 25400: XXXX 1773314408927, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314408929 XXXX 1773314408929, Thread 25400: XXXX 1773314408929, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314409027 XXXX 1773314409027, Thread 25400: XXXX 1773314409027, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314409029 XXXX 1773314409029, Thread 25400: XXXX 1773314409029, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314409128 XXXX 1773314409128, Thread 25400: XXXX 1773314409128, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314409131 XXXX 1773314409131, Thread 25400: XXXX 1773314409131, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314409230 XXXX 1773314409230, Thread 25400: XXXX 1773314409230, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314409232 XXXX 1773314409232, Thread 25400: XXXX 1773314409232, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314409332 XXXX 1773314409332, Thread 25400: XXXX 1773314409332, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314409334 XXXX 1773314409334, Thread 25400: XXXX 1773314409334, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314409432 XXXX 1773314409432, Thread 25400: XXXX 1773314409432, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314409435 XXXX 1773314409435, Thread 25400: XXXX 1773314409435, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314409534 XXXX 1773314409534, Thread 25400: XXXX 1773314409534, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314409536 XXXX 1773314409536, Thread 25400: XXXX 1773314409536, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314409635 XXXX 1773314409635, Thread 25400: XXXX 1773314409635, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314409637 XXXX 1773314409637, Thread 25400: XXXX 1773314409637, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314409736 XXXX 1773314409736, Thread 25400: XXXX 1773314409736, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314409738 XXXX 1773314409738, Thread 25400: XXXX 1773314409738, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314409837 XXXX 1773314409837, Thread 25400: XXXX 1773314409837, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314409839 XXXX 1773314409839, Thread 25400: XXXX 1773314409839, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314409938 XXXX 1773314409938, Thread 25400: XXXX 1773314409938, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314409941 XXXX 1773314409941, Thread 25400: XXXX 1773314409941, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314410039 XXXX 1773314410039, Thread 25400: XXXX 1773314410039, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314410042 XXXX 1773314410042, Thread 25400: XXXX 1773314410042, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314410141 XXXX 1773314410141, Thread 25400: XXXX 1773314410141, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314410144 XXXX 1773314410144, Thread 25400: XXXX 1773314410144, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314410243 XXXX 1773314410243, Thread 25400: XXXX 1773314410243, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314410245 XXXX 1773314410245, Thread 25400: XXXX 1773314410245, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314410344 XXXX 1773314410344, Thread 25400: XXXX 1773314410344, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314410347 XXXX 1773314410347, Thread 25400: XXXX 1773314410347, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314410445 XXXX 1773314410445, Thread 25400: XXXX 1773314410445, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314410448 XXXX 1773314410448, Thread 25400: XXXX 1773314410448, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314410546 XXXX 1773314410546, Thread 25400: XXXX 1773314410546, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314410549 XXXX 1773314410549, Thread 25400: XXXX 1773314410549, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314410648 XXXX 1773314410648, Thread 25400: XXXX 1773314410648, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314410650 XXXX 1773314410650, Thread 25400: XXXX 1773314410650, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314410750 XXXX 1773314410750, Thread 25400: XXXX 1773314410750, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314410753 XXXX 1773314410753, Thread 25400: XXXX 1773314410753, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314410850 XXXX 1773314410850, Thread 25400: XXXX 1773314410850, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314410852 XXXX 1773314410852, Thread 25400: XXXX 1773314410852, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314410952 XXXX 1773314410952, Thread 25400: XXXX 1773314410952, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314410954 XXXX 1773314410954, Thread 25400: XXXX 1773314410954, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314411054 XXXX 1773314411054, Thread 25400: XXXX 1773314411054, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314411056 XXXX 1773314411056, Thread 25400: XXXX 1773314411056, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314411155 XXXX 1773314411155, Thread 25400: XXXX 1773314411155, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314411158 XXXX 1773314411158, Thread 25400: XXXX 1773314411158, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314411257 XXXX 1773314411257, Thread 25400: XXXX 1773314411257, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314411259 XXXX 1773314411259, Thread 25400: XXXX 1773314411259, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314411358 XXXX 1773314411358, Thread 25400: XXXX 1773314411358, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314411360 XXXX 1773314411360, Thread 25400: XXXX 1773314411360, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314411459 XXXX 1773314411459, Thread 25400: XXXX 1773314411459, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314411462 XXXX 1773314411462, Thread 25400: XXXX 1773314411462, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314411560 XXXX 1773314411560, Thread 25400: XXXX 1773314411560, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314411562 XXXX 1773314411562, Thread 25400: XXXX 1773314411562, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314411661 XXXX 1773314411661, Thread 25400: XXXX 1773314411661, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314411663 XXXX 1773314411663, Thread 25400: XXXX 1773314411663, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314411763 XXXX 1773314411763, Thread 25400: XXXX 1773314411763, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314411766 XXXX 1773314411766, Thread 25400: XXXX 1773314411766, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314411863 XXXX 1773314411863, Thread 25400: XXXX 1773314411863, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314411865 XXXX 1773314411865, Thread 25400: XXXX 1773314411865, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314411965 XXXX 1773314411965, Thread 25400: XXXX 1773314411965, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314411967 XXXX 1773314411967, Thread 25400: XXXX 1773314411967, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314412066 XXXX 1773314412066, Thread 25400: XXXX 1773314412066, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314412069 XXXX 1773314412069, Thread 25400: XXXX 1773314412069, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314412167 XXXX 1773314412167, Thread 25400: XXXX 1773314412167, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314412170 XXXX 1773314412170, Thread 25400: XXXX 1773314412170, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314412268 XXXX 1773314412268, Thread 25400: XXXX 1773314412268, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314412272 XXXX 1773314412272, Thread 25400: XXXX 1773314412272, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314412370 XXXX 1773314412370, Thread 25400: XXXX 1773314412370, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314412373 XXXX 1773314412373, Thread 25400: XXXX 1773314412373, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314412470 XXXX 1773314412470, Thread 25400: XXXX 1773314412470, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314412473 XXXX 1773314412473, Thread 25400: XXXX 1773314412473, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314412572 XXXX 1773314412572, Thread 25400: XXXX 1773314412572, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314412575 XXXX 1773314412575, Thread 25400: XXXX 1773314412575, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314412673 XXXX 1773314412673, Thread 25400: XXXX 1773314412673, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314412676 XXXX 1773314412676, Thread 25400: XXXX 1773314412676, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314412775 XXXX 1773314412775, Thread 25400: XXXX 1773314412775, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314412777 XXXX 1773314412777, Thread 25400: XXXX 1773314412777, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314412875 XXXX 1773314412875, Thread 25400: XXXX 1773314412875, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314412877 XXXX 1773314412877, Thread 25400: XXXX 1773314412877, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314412978 XXXX 1773314412978, Thread 25400: XXXX 1773314412978, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314412980 XXXX 1773314412980, Thread 25400: XXXX 1773314412980, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314413078 XXXX 1773314413078, Thread 25400: XXXX 1773314413078, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314413081 XXXX 1773314413081, Thread 25400: XXXX 1773314413081, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314413180 XXXX 1773314413180, Thread 25400: XXXX 1773314413180, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314413183 XXXX 1773314413183, Thread 25400: XXXX 1773314413183, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314413283 XXXX 1773314413283, Thread 25400: XXXX 1773314413283, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314413285 XXXX 1773314413285, Thread 25400: XXXX 1773314413285, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314413383 XXXX 1773314413383, Thread 25400: XXXX 1773314413383, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314413385 XXXX 1773314413385, Thread 25400: XXXX 1773314413385, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314413485 XXXX 1773314413485, Thread 25400: XXXX 1773314413485, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314413487 XXXX 1773314413487, Thread 25400: XXXX 1773314413487, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314413586 XXXX 1773314413586, Thread 25400: XXXX 1773314413586, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314413588 XXXX 1773314413588, Thread 25400: XXXX 1773314413588, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314413687 XXXX 1773314413687, Thread 25400: XXXX 1773314413687, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314413690 XXXX 1773314413690, Thread 25400: XXXX 1773314413690, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314413790 XXXX 1773314413789, Thread 25400: XXXX 1773314413789, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314413792 XXXX 1773314413792, Thread 25400: XXXX 1773314413792, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314413891 XXXX 1773314413891, Thread 25400: XXXX 1773314413891, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314413894 XXXX 1773314413894, Thread 25400: XXXX 1773314413894, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314413992 XXXX 1773314413992, Thread 25400: XXXX 1773314413992, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314413995 XXXX 1773314413995, Thread 25400: XXXX 1773314413995, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314414092 XXXX 1773314414092, Thread 25400: XXXX 1773314414092, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314414095 XXXX 1773314414095, Thread 25400: XXXX 1773314414095, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314414193 XXXX 1773314414193, Thread 25400: XXXX 1773314414193, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314414196 XXXX 1773314414196, Thread 25400: XXXX 1773314414196, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314414293 XXXX 1773314414293, Thread 25400: XXXX 1773314414293, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314414296 XXXX 1773314414296, Thread 25400: XXXX 1773314414296, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314414394 XXXX 1773314414394, Thread 25400: XXXX 1773314414394, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314414396 XXXX 1773314414396, Thread 25400: XXXX 1773314414396, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314414495 XXXX 1773314414495, Thread 25400: XXXX 1773314414495, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314414498 XXXX 1773314414498, Thread 25400: XXXX 1773314414498, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314414596 XXXX 1773314414596, Thread 25400: XXXX 1773314414596, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314414599 XXXX 1773314414599, Thread 25400: XXXX 1773314414599, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314414698 XXXX 1773314414698, Thread 25400: XXXX 1773314414698, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314414700 XXXX 1773314414700, Thread 25400: XXXX 1773314414700, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314414797 XXXX 1773314414797, Thread 25400: XXXX 1773314414797, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314414800 XXXX 1773314414800, Thread 25400: XXXX 1773314414800, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314414897 XXXX 1773314414897, Thread 25400: XXXX 1773314414897, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314414900 XXXX 1773314414900, Thread 25400: XXXX 1773314414900, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314414998 XXXX 1773314414998, Thread 25400: XXXX 1773314414998, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314415001 XXXX 1773314415001, Thread 25400: XXXX 1773314415001, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314415100 XXXX 1773314415100, Thread 25400: XXXX 1773314415100, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314415102 XXXX 1773314415102, Thread 25400: XXXX 1773314415102, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314415201 XXXX 1773314415201, Thread 25400: XXXX 1773314415201, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314415203 XXXX 1773314415203, Thread 25400: XXXX 1773314415203, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314415302 XXXX 1773314415302, Thread 25400: XXXX 1773314415302, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314415305 XXXX 1773314415305, Thread 25400: XXXX 1773314415305, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314415402 XXXX 1773314415402, Thread 25400: XXXX 1773314415402, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314415405 XXXX 1773314415405, Thread 25400: XXXX 1773314415405, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314415504 XXXX 1773314415504, Thread 25400: XXXX 1773314415504, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314415507 XXXX 1773314415507, Thread 25400: XXXX 1773314415507, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314415606 XXXX 1773314415606, Thread 25400: XXXX 1773314415606, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314415609 XXXX 1773314415609, Thread 25400: XXXX 1773314415609, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314415708 XXXX 1773314415708, Thread 25400: XXXX 1773314415706, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314415710 XXXX 1773314415710, Thread 25400: XXXX 1773314415710, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314415807 XXXX 1773314415807, Thread 25400: XXXX 1773314415807, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314415810 XXXX 1773314415810, Thread 25400: XXXX 1773314415810, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314415908 XXXX 1773314415908, Thread 25400: XXXX 1773314415908, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314415910 XXXX 1773314415910, Thread 25400: XXXX 1773314415910, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314416008 XXXX 1773314416008, Thread 25400: XXXX 1773314416008, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314416011 XXXX 1773314416011, Thread 25400: XXXX 1773314416011, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314416109 XXXX 1773314416109, Thread 25400: XXXX 1773314416109, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314416112 XXXX 1773314416112, Thread 25400: XXXX 1773314416112, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314416212 XXXX 1773314416212, Thread 25400: XXXX 1773314416212, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314416214 XXXX 1773314416214, Thread 25400: XXXX 1773314416214, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314416312 XXXX 1773314416312, Thread 25400: XXXX 1773314416312, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314416315 XXXX 1773314416315, Thread 25400: XXXX 1773314416315, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314416413 XXXX 1773314416413, Thread 25400: XXXX 1773314416413, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314416415 XXXX 1773314416415, Thread 25400: XXXX 1773314416415, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314416515 XXXX 1773314416515, Thread 25400: XXXX 1773314416515, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314416517 XXXX 1773314416517, Thread 25400: XXXX 1773314416517, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314416615 XXXX 1773314416615, Thread 25400: XXXX 1773314416615, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314416618 XXXX 1773314416618, Thread 25400: XXXX 1773314416618, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314416717 XXXX 1773314416717, Thread 25400: XXXX 1773314416717, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314416719 XXXX 1773314416719, Thread 25400: XXXX 1773314416719, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314416817 XXXX 1773314416817, Thread 25400: XXXX 1773314416817, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314416819 XXXX 1773314416819, Thread 25400: XXXX 1773314416819, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314416918 XXXX 1773314416918, Thread 25400: XXXX 1773314416918, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314416921 XXXX 1773314416921, Thread 25400: XXXX 1773314416921, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314417018 XXXX 1773314417018, Thread 25400: XXXX 1773314417018, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314417021 XXXX 1773314417021, Thread 25400: XXXX 1773314417021, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314417118 XXXX 1773314417118, Thread 25400: XXXX 1773314417118, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314417121 XXXX 1773314417121, Thread 25400: XXXX 1773314417121, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314417218 XXXX 1773314417218, Thread 25400: XXXX 1773314417218, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314417220 XXXX 1773314417220, Thread 25400: XXXX 1773314417220, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314417320 XXXX 1773314417320, Thread 25400: XXXX 1773314417320, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314417322 XXXX 1773314417322, Thread 25400: XXXX 1773314417322, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314417422 XXXX 1773314417422, Thread 25400: XXXX 1773314417422, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314417424 XXXX 1773314417424, Thread 25400: XXXX 1773314417424, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314417522 XXXX 1773314417522, Thread 25400: XXXX 1773314417522, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314417525 XXXX 1773314417525, Thread 25400: XXXX 1773314417525, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314417623 XXXX 1773314417623, Thread 25400: XXXX 1773314417623, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314417626 XXXX 1773314417626, Thread 25400: XXXX 1773314417626, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314417724 XXXX 1773314417724, Thread 25400: XXXX 1773314417724, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314417727 XXXX 1773314417727, Thread 25400: XXXX 1773314417727, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314417825 XXXX 1773314417825, Thread 25400: XXXX 1773314417825, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314417828 XXXX 1773314417828, Thread 25400: XXXX 1773314417828, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314417927 XXXX 1773314417927, Thread 25400: XXXX 1773314417926, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314417929 XXXX 1773314417929, Thread 25400: XXXX 1773314417929, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314418028 XXXX 1773314418028, Thread 25400: XXXX 1773314418028, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314418030 XXXX 1773314418030, Thread 25400: XXXX 1773314418030, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314418129 XXXX 1773314418129, Thread 25400: XXXX 1773314418129, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314418132 XXXX 1773314418132, Thread 25400: XXXX 1773314418132, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314418230 XXXX 1773314418230, Thread 25400: XXXX 1773314418230, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314418233 XXXX 1773314418233, Thread 25400: XXXX 1773314418233, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314418330 XXXX 1773314418330, Thread 25400: XXXX 1773314418330, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314418333 XXXX 1773314418333, Thread 25400: XXXX 1773314418333, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314418432 XXXX 1773314418432, Thread 25400: XXXX 1773314418432, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314418435 XXXX 1773314418435, Thread 25400: XXXX 1773314418435, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314418533 XXXX 1773314418533, Thread 25400: XXXX 1773314418533, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314418536 XXXX 1773314418536, Thread 25400: XXXX 1773314418536, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314418636 XXXX 1773314418636, Thread 25400: XXXX 1773314418636, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314418638 XXXX 1773314418638, Thread 25400: XXXX 1773314418638, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314418737 XXXX 1773314418737, Thread 25400: XXXX 1773314418737, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314418739 XXXX 1773314418739, Thread 25400: XXXX 1773314418739, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314418837 XXXX 1773314418837, Thread 25400: XXXX 1773314418837, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314418840 XXXX 1773314418840, Thread 25400: XXXX 1773314418840, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314418939 XXXX 1773314418939, Thread 25400: XXXX 1773314418939, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314418942 XXXX 1773314418942, Thread 25400: XXXX 1773314418942, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314419041 XXXX 1773314419041, Thread 25400: XXXX 1773314419041, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314419044 XXXX 1773314419044, Thread 25400: XXXX 1773314419044, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314419143 XXXX 1773314419143, Thread 25400: XXXX 1773314419143, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314419145 XXXX 1773314419145, Thread 25400: XXXX 1773314419145, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314419243 XXXX 1773314419243, Thread 25400: XXXX 1773314419243, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314419246 XXXX 1773314419246, Thread 25400: XXXX 1773314419246, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314419344 XXXX 1773314419344, Thread 25400: XXXX 1773314419344, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314419347 XXXX 1773314419347, Thread 25400: XXXX 1773314419347, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314419445 XXXX 1773314419445, Thread 25400: XXXX 1773314419445, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314419448 XXXX 1773314419448, Thread 25400: XXXX 1773314419448, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314419547 XXXX 1773314419547, Thread 25400: XXXX 1773314419547, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314419549 XXXX 1773314419549, Thread 25400: XXXX 1773314419549, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314419649 XXXX 1773314419649, Thread 25400: XXXX 1773314419649, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314419651 XXXX 1773314419651, Thread 25400: XXXX 1773314419651, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314419751 XXXX 1773314419751, Thread 25400: XXXX 1773314419751, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314419753 XXXX 1773314419753, Thread 25400: XXXX 1773314419753, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314419851 XXXX 1773314419851, Thread 25400: XXXX 1773314419851, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314419853 XXXX 1773314419853, Thread 25400: XXXX 1773314419853, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314419952 XXXX 1773314419952, Thread 25400: XXXX 1773314419952, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314419954 XXXX 1773314419954, Thread 25400: XXXX 1773314419954, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314420054 XXXX 1773314420054, Thread 25400: XXXX 1773314420054, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314420056 XXXX 1773314420056, Thread 25400: XXXX 1773314420056, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314420156 XXXX 1773314420156, Thread 25400: XXXX 1773314420156, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314420158 XXXX 1773314420158, Thread 25400: XXXX 1773314420158, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314420256 XXXX 1773314420256, Thread 25400: XXXX 1773314420256, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314420259 XXXX 1773314420259, Thread 25400: XXXX 1773314420259, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314420357 XXXX 1773314420357, Thread 25400: XXXX 1773314420357, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314420359 XXXX 1773314420359, Thread 25400: XXXX 1773314420359, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314420459 XXXX 1773314420459, Thread 25400: XXXX 1773314420459, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314420461 XXXX 1773314420461, Thread 25400: XXXX 1773314420461, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314420560 XXXX 1773314420560, Thread 25400: XXXX 1773314420560, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314420562 XXXX 1773314420562, Thread 25400: XXXX 1773314420562, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314420662 XXXX 1773314420662, Thread 25400: XXXX 1773314420662, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314420665 XXXX 1773314420665, Thread 25400: XXXX 1773314420665, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314420765 XXXX 1773314420765, Thread 25400: XXXX 1773314420765, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314420767 XXXX 1773314420767, Thread 25400: XXXX 1773314420767, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314420867 XXXX 1773314420867, Thread 25400: XXXX 1773314420867, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314420869 XXXX 1773314420869, Thread 25400: XXXX 1773314420869, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314420967 XXXX 1773314420967, Thread 25400: XXXX 1773314420967, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314420970 XXXX 1773314420970, Thread 25400: XXXX 1773314420970, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314421068 XXXX 1773314421068, Thread 25400: XXXX 1773314421068, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314421070 XXXX 1773314421070, Thread 25400: XXXX 1773314421070, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314421169 XXXX 1773314421169, Thread 25400: XXXX 1773314421169, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314421172 XXXX 1773314421172, Thread 25400: XXXX 1773314421172, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314421271 XXXX 1773314421271, Thread 25400: XXXX 1773314421271, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314421273 XXXX 1773314421273, Thread 25400: XXXX 1773314421273, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314421372 XXXX 1773314421372, Thread 25400: XXXX 1773314421372, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314421375 XXXX 1773314421375, Thread 25400: XXXX 1773314421375, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314421473 XXXX 1773314421473, Thread 25400: XXXX 1773314421473, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314421476 XXXX 1773314421475, Thread 25400: XXXX 1773314421475, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314421575 XXXX 1773314421575, Thread 25400: XXXX 1773314421575, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314421578 XXXX 1773314421578, Thread 25400: XXXX 1773314421578, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314421677 XXXX 1773314421677, Thread 25400: XXXX 1773314421677, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314421680 XXXX 1773314421680, Thread 25400: XXXX 1773314421680, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314421780 XXXX 1773314421780, Thread 25400: XXXX 1773314421780, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314421783 XXXX 1773314421783, Thread 25400: XXXX 1773314421783, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314421881 XXXX 1773314421881, Thread 25400: XXXX 1773314421881, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314421884 XXXX 1773314421884, Thread 25400: XXXX 1773314421884, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314421983 XXXX 1773314421983, Thread 25400: XXXX 1773314421983, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314421986 XXXX 1773314421986, Thread 25400: XXXX 1773314421986, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314422084 XXXX 1773314422084, Thread 25400: XXXX 1773314422084, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314422087 XXXX 1773314422087, Thread 25400: XXXX 1773314422087, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314422185 XXXX 1773314422185, Thread 25400: XXXX 1773314422185, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314422188 XXXX 1773314422188, Thread 25400: XXXX 1773314422188, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314422287 XXXX 1773314422287, Thread 25400: XXXX 1773314422287, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314422289 XXXX 1773314422289, Thread 25400: XXXX 1773314422289, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314422387 XXXX 1773314422387, Thread 25400: XXXX 1773314422387, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314422390 XXXX 1773314422390, Thread 25400: XXXX 1773314422390, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314422488 XXXX 1773314422488, Thread 25400: XXXX 1773314422488, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314422491 XXXX 1773314422491, Thread 25400: XXXX 1773314422491, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314422590 XXXX 1773314422590, Thread 25400: XXXX 1773314422590, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314422593 XXXX 1773314422593, Thread 25400: XXXX 1773314422593, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314422693 XXXX 1773314422693, Thread 25400: XXXX 1773314422693, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314422695 XXXX 1773314422695, Thread 25400: XXXX 1773314422695, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314422793 XXXX 1773314422793, Thread 25400: XXXX 1773314422793, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314422796 XXXX 1773314422796, Thread 25400: XXXX 1773314422796, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314422894 XXXX 1773314422894, Thread 25400: XXXX 1773314422894, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314422896 XXXX 1773314422896, Thread 25400: XXXX 1773314422896, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314422996 XXXX 1773314422996, Thread 25400: XXXX 1773314422996, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314422999 XXXX 1773314422999, Thread 25400: XXXX 1773314422999, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314423099 XXXX 1773314423099, Thread 25400: XXXX 1773314423099, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314423101 XXXX 1773314423101, Thread 25400: XXXX 1773314423101, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314423201 XXXX 1773314423201, Thread 25400: XXXX 1773314423201, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314423203 XXXX 1773314423203, Thread 25400: XXXX 1773314423203, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314423302 XXXX 1773314423302, Thread 25400: XXXX 1773314423302, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314423305 XXXX 1773314423305, Thread 25400: XXXX 1773314423305, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314423403 XXXX 1773314423403, Thread 25400: XXXX 1773314423403, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314423406 XXXX 1773314423406, Thread 25400: XXXX 1773314423406, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314423505 XXXX 1773314423505, Thread 25400: XXXX 1773314423505, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314423508 XXXX 1773314423508, Thread 25400: XXXX 1773314423508, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314423607 XXXX 1773314423607, Thread 25400: XXXX 1773314423607, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314423610 XXXX 1773314423610, Thread 25400: XXXX 1773314423610, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314423708 XXXX 1773314423708, Thread 25400: XXXX 1773314423708, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314423711 XXXX 1773314423711, Thread 25400: XXXX 1773314423711, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314423809 XXXX 1773314423809, Thread 25400: XXXX 1773314423809, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314423812 XXXX 1773314423812, Thread 25400: XXXX 1773314423812, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314423908 XXXX 1773314423908, Thread 25400: XXXX 1773314423908, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314423909 XXXX 1773314423909, Thread 25400: XXXX 1773314423909, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314424009 XXXX 1773314424009, Thread 25400: XXXX 1773314424009, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314424012 XXXX 1773314424012, Thread 25400: XXXX 1773314424012, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314424110 XXXX 1773314424110, Thread 25400: XXXX 1773314424110, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314424112 XXXX 1773314424112, Thread 25400: XXXX 1773314424112, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314424211 XXXX 1773314424211, Thread 25400: XXXX 1773314424211, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314424214 XXXX 1773314424214, Thread 25400: XXXX 1773314424214, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314424312 XXXX 1773314424312, Thread 25400: XXXX 1773314424312, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314424315 XXXX 1773314424315, Thread 25400: XXXX 1773314424315, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314424414 XXXX 1773314424414, Thread 25400: XXXX 1773314424414, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314424416 XXXX 1773314424416, Thread 25400: XXXX 1773314424416, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314424515 XXXX 1773314424515, Thread 25400: XXXX 1773314424515, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314424518 XXXX 1773314424518, Thread 25400: XXXX 1773314424518, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314424616 XXXX 1773314424616, Thread 25400: XXXX 1773314424616, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314424619 XXXX 1773314424619, Thread 25400: XXXX 1773314424619, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314424719 XXXX 1773314424719, Thread 25400: XXXX 1773314424719, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314424722 XXXX 1773314424722, Thread 25400: XXXX 1773314424722, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314424821 XXXX 1773314424821, Thread 25400: XXXX 1773314424821, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314424823 XXXX 1773314424823, Thread 25400: XXXX 1773314424823, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314424922 XXXX 1773314424922, Thread 25400: XXXX 1773314424922, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314424925 XXXX 1773314424925, Thread 25400: XXXX 1773314424925, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314425023 XXXX 1773314425023, Thread 25400: XXXX 1773314425023, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314425026 XXXX 1773314425026, Thread 25400: XXXX 1773314425026, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314425126 XXXX 1773314425126, Thread 25400: XXXX 1773314425126, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314425128 XXXX 1773314425128, Thread 25400: XXXX 1773314425128, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314425227 XXXX 1773314425227, Thread 25400: XXXX 1773314425227, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314425229 XXXX 1773314425229, Thread 25400: XXXX 1773314425229, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314425328 XXXX 1773314425328, Thread 25400: XXXX 1773314425328, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314425331 XXXX 1773314425331, Thread 25400: XXXX 1773314425331, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314425429 XXXX 1773314425429, Thread 25400: XXXX 1773314425429, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314425432 XXXX 1773314425432, Thread 25400: XXXX 1773314425432, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314425532 XXXX 1773314425532, Thread 25400: XXXX 1773314425532, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314425535 XXXX 1773314425535, Thread 25400: XXXX 1773314425535, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314425633 XXXX 1773314425633, Thread 25400: XXXX 1773314425633, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314425636 XXXX 1773314425636, Thread 25400: XXXX 1773314425636, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314425735 XXXX 1773314425735, Thread 25400: XXXX 1773314425735, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314425737 XXXX 1773314425737, Thread 25400: XXXX 1773314425737, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314425835 XXXX 1773314425835, Thread 25400: XXXX 1773314425835, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314425838 XXXX 1773314425838, Thread 25400: XXXX 1773314425838, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314425937 XXXX 1773314425937, Thread 25400: XXXX 1773314425937, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314425939 XXXX 1773314425939, Thread 25400: XXXX 1773314425939, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314426039 XXXX 1773314426039, Thread 25400: XXXX 1773314426039, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314426042 XXXX 1773314426042, Thread 25400: XXXX 1773314426042, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314426141 XXXX 1773314426141, Thread 25400: XXXX 1773314426141, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314426144 XXXX 1773314426144, Thread 25400: XXXX 1773314426144, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314426244 XXXX 1773314426244, Thread 25400: XXXX 1773314426244, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314426246 XXXX 1773314426246, Thread 25400: XXXX 1773314426246, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314426344 XXXX 1773314426344, Thread 25400: XXXX 1773314426344, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314426347 XXXX 1773314426347, Thread 25400: XXXX 1773314426347, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314426446 XXXX 1773314426446, Thread 25400: XXXX 1773314426446, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314426449 XXXX 1773314426449, Thread 25400: XXXX 1773314426449, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314426548 XXXX 1773314426548, Thread 25400: XXXX 1773314426548, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314426551 XXXX 1773314426551, Thread 25400: XXXX 1773314426551, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314426649 XXXX 1773314426649, Thread 25400: XXXX 1773314426649, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314426652 XXXX 1773314426652, Thread 25400: XXXX 1773314426652, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314426751 XXXX 1773314426751, Thread 25400: XXXX 1773314426751, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314426753 XXXX 1773314426753, Thread 25400: XXXX 1773314426753, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314426852 XXXX 1773314426852, Thread 25400: XXXX 1773314426852, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314426854 XXXX 1773314426854, Thread 25400: XXXX 1773314426854, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314426954 XXXX 1773314426954, Thread 25400: XXXX 1773314426954, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314426956 XXXX 1773314426956, Thread 25400: XXXX 1773314426956, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314427055 XXXX 1773314427055, Thread 25400: XXXX 1773314427055, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314427057 XXXX 1773314427057, Thread 25400: XXXX 1773314427057, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314427155 XXXX 1773314427155, Thread 25400: XXXX 1773314427155, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314427158 XXXX 1773314427158, Thread 25400: XXXX 1773314427158, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314427258 XXXX 1773314427258, Thread 25400: XXXX 1773314427258, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314427261 XXXX 1773314427261, Thread 25400: XXXX 1773314427261, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314427360 XXXX 1773314427360, Thread 25400: XXXX 1773314427360, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314427362 XXXX 1773314427362, Thread 25400: XXXX 1773314427362, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314427462 XXXX 1773314427462, Thread 25400: XXXX 1773314427462, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314427464 XXXX 1773314427464, Thread 25400: XXXX 1773314427464, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314427562 XXXX 1773314427562, Thread 25400: XXXX 1773314427562, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314427564 XXXX 1773314427564, Thread 25400: XXXX 1773314427564, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314427663 XXXX 1773314427663, Thread 25400: XXXX 1773314427663, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314427666 XXXX 1773314427666, Thread 25400: XXXX 1773314427666, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314427764 XXXX 1773314427764, Thread 25400: XXXX 1773314427764, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314427767 XXXX 1773314427767, Thread 25400: XXXX 1773314427767, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314427866 XXXX 1773314427866, Thread 25400: XXXX 1773314427866, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314427869 XXXX 1773314427869, Thread 25400: XXXX 1773314427869, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314427967 XXXX 1773314427967, Thread 25400: XXXX 1773314427967, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314427970 XXXX 1773314427970, Thread 25400: XXXX 1773314427970, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314428068 XXXX 1773314428068, Thread 25400: XXXX 1773314428068, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314428071 XXXX 1773314428071, Thread 25400: XXXX 1773314428071, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314428170 XXXX 1773314428170, Thread 25400: XXXX 1773314428170, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314428172 XXXX 1773314428172, Thread 25400: XXXX 1773314428172, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314428271 XXXX 1773314428271, Thread 25400: XXXX 1773314428271, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314428273 XXXX 1773314428273, Thread 25400: XXXX 1773314428273, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314428372 XXXX 1773314428372, Thread 25400: XXXX 1773314428372, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314428374 XXXX 1773314428374, Thread 25400: XXXX 1773314428374, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314428474 XXXX 1773314428474, Thread 25400: XXXX 1773314428474, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314428477 XXXX 1773314428477, Thread 25400: XXXX 1773314428477, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314428577 XXXX 1773314428577, Thread 25400: XXXX 1773314428577, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314428578 XXXX 1773314428578, Thread 25400: XXXX 1773314428578, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314428678 XXXX 1773314428678, Thread 25400: XXXX 1773314428678, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314428680 XXXX 1773314428680, Thread 25400: XXXX 1773314428680, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314428780 XXXX 1773314428780, Thread 25400: XXXX 1773314428780, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314428782 XXXX 1773314428782, Thread 25400: XXXX 1773314428782, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314428880 XXXX 1773314428880, Thread 25400: XXXX 1773314428880, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314428882 XXXX 1773314428882, Thread 25400: XXXX 1773314428882, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314428982 XXXX 1773314428982, Thread 25400: XXXX 1773314428982, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314428984 XXXX 1773314428984, Thread 25400: XXXX 1773314428984, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314429083 XXXX 1773314429083, Thread 25400: XXXX 1773314429083, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314429086 XXXX 1773314429086, Thread 25400: XXXX 1773314429086, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314429184 XXXX 1773314429184, Thread 25400: XXXX 1773314429184, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314429186 XXXX 1773314429186, Thread 25400: XXXX 1773314429186, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314429285 XXXX 1773314429285, Thread 25400: XXXX 1773314429285, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314429287 XXXX 1773314429287, Thread 25400: XXXX 1773314429287, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314429387 XXXX 1773314429387, Thread 25400: XXXX 1773314429387, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314429389 XXXX 1773314429389, Thread 25400: XXXX 1773314429389, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314429488 XXXX 1773314429488, Thread 25400: XXXX 1773314429488, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314429491 XXXX 1773314429491, Thread 25400: XXXX 1773314429491, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314429590 XXXX 1773314429590, Thread 25400: XXXX 1773314429590, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314429592 XXXX 1773314429592, Thread 25400: XXXX 1773314429592, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314429691 XXXX 1773314429691, Thread 25400: XXXX 1773314429691, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314429694 XXXX 1773314429694, Thread 25400: XXXX 1773314429694, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314429791 XXXX 1773314429791, Thread 25400: XXXX 1773314429791, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314429794 XXXX 1773314429794, Thread 25400: XXXX 1773314429794, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314429892 XXXX 1773314429892, Thread 25400: XXXX 1773314429892, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314429895 XXXX 1773314429895, Thread 25400: XXXX 1773314429895, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314429993 XXXX 1773314429993, Thread 25400: XXXX 1773314429993, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314429996 XXXX 1773314429996, Thread 25400: XXXX 1773314429996, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314430095 XXXX 1773314430095, Thread 25400: XXXX 1773314430095, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314430098 XXXX 1773314430098, Thread 25400: XXXX 1773314430098, Exiting Thread 25400: Commands::runScriptBasic  
+25400 1773314430103 XXXX 1773314430103, Thread 25400: XXXX 1773314430103, Entering Thread 25400: Commands::runScriptBasic, script name = GetHaltStatus, timeOut = -1 ms  
+25400 1773314430104 XXXX 1773314430104, Thread 25400: XXXX 1773314430104, Exiting Thread 25400: Commands::runScriptBasic  
+
+25400 1773314430105 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX795F512L Pre:HaltTarget
+25400 1773314430105 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX795F512L Payload
+25400 1773314430105 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX795F512L null
+25400 1773314430105 GEN4_TO_CONTROLLER_LOG:GEN4_DEBUG_INT_LOG_PIC32MX795F512L Payload End
+25400 1773314430105 XXXX 1773314430105, Thread 25400: XXXX 1773314430105, Entering Thread 25400: Commands::runScriptBasic, script name = Halt, timeOut = -1 ms  
+25400 1773314440110 XXXX 1773314440110, Thread 25400: ToolCommUsb::read, com.Received returned -1 
+25400 1773314440111 XXXX 1773314440111, Thread 25400: transfer: exception after writeHeaderAndGetResult null 
+25400 1773314440111 XXXX 1773314440111, Thread 25400: XXXX 1773314440111, Entering Thread 25400: ToolCommUsb::recoverFromProtocolError, type = NO_SCRIPT  
+25400 1773314440113 XXXX 1773314440113, Thread 25400: Send Abort Script Engine Command 
+25400 1773314440113 XXXX 1773314440113, Thread 25400: XXXX 1773314440113, Entering Thread 25400: ToolCommUsb::killScriptEngine  
+25400 1773314440113 XXXX 1773314440113, Thread 25400: XXXX 1773314440113, Exiting Thread 25400: ToolCommUsb::killScriptEngine  
+25400 1773314440113 XXXX 1773314440113, Thread 25400: Successfully Sent Abort Script EngineCommand 
+25400 1773314440113 XXXX 1773314440113, Thread 25400: Exiting recoverFromProtocolError 
+25400 1773314440113 XXXX 1773314440113, Thread 25400: XXXX 1773314440113, Exiting Thread 25400: ToolCommUsb::recoverFromProtocolError,  
+25400 1773314440113 XXXX 1773314440113, Thread 25400: transfer: after recoverFromProtocolError 

@@ -195,7 +195,7 @@ void APP_Tasks ( void )
         }
 
        case APP_STATE_SERVICE_TASKS:
-            LED2_W = !LED2_R; // Toggle Led2
+            BSP_LEDToggle(BSP_LED_2);
             // Execution du menu
             MENU_Execute(&LocalParamGen);
             

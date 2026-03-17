@@ -55,7 +55,7 @@ void  GENSIG_UpdatePeriode(S_ParamGen *pParam)
 // Mise à jour du signal (forme, amplitude, offset)
 void  GENSIG_UpdateSignal(S_ParamGen *pParam)
 {
-    const float mvStep = (DAC_MAX_VALUE / 
+    const float mvStep = ((float)DAC_MAX_VALUE / 
         (DAC_MAX_VOLTAGE_MV - DAC_MIN_VOLTAGE_MV));
     uint8_t echCounter;
     
